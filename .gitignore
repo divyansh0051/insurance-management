@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Build outputs
+dist/
+build/
+*.log
+
+# SQLite Database
+*.db
+*.sqlite
+*.sqlite-journal
+backend/prisma/dev.db
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
