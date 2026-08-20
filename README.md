@@ -6,7 +6,7 @@ A modern, full-stack role-based Insurance Management Platform built with **React
 
 ## 🚀 Live Demo & Links
 
-- **Live Deployed App**: [https://insurancemangement.vercel.app/login](https://insurance-management-m93tyrauy.vercel.app/login)
+- **Live Deployed App**: [https://insurancemangement.vercel.app/login](insurance-management-24pdy94ta.vercel.app)
 - **GitHub Repository**: [https://github.com/divyansh0051/insurance-management](https://github.com/divyansh0051/insurance-management)
 
 ---
